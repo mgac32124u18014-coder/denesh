@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>My Portfolio</title>
+
+  <style>
+
+    /* ===== Global Styles ===== */
+
+    * {
+
+      margin: 0;
+
+      padding: 0;
+
+      box-sizing: border-box;
+
+      font-family: Arial, sans-serif;
+
+    }
+
+    body {
+
+      line-height: 1.6;
+
+      background: #f5f7fa;
+
+      color: #333;
+
+    }
+
+    a {
+
+      text-decoration: none;
+
+      color: inherit;
+
+    }
+
+    /* ===== Navbar ===== */
+
+    header {
+
+      background: #111;
+
+      color: #fff;
+
+      padding: 1rem 2rem;
+
+      position: sticky;
+
+      top: 0;
+
+      z-index: 1000;
+
+    }
+
+    nav {
+
+      display: flex;
+
+      justify-content: space-between;
+
+      align-items: center;
+
+    }
+
+    nav ul {
+
+      display: flex;
+
+      list-style: none;
+
+    }
+
+    nav ul li {
+
+      margin: 0 15px;
+
+    }
+
+    nav ul li a {
+
+      color: #fff;
+
+      transition: color 0.3s;
+
+    }
+
+    nav ul li a:hover {
+
+      color: #00bcd4;
+
+    }
+
+    /* ===== Hero Section ===== */
+
+    .hero {
+
+      display: flex;
+
+      flex-direction: column;
+
+      align-items: center;
+
+      justify-content: center;
+
+      height: 100vh;
+
+      background: linear-gradient(to right, #00bcd4, #2196f3);
+
+      color: white;
+
+      text-align: center;
+
+    }
+
+    .hero h1 {
+
+      font-size: 3rem;
+
+      margin-bottom: 10px;
+
+    }
+
+    .hero p {
+
+      font-size: 1.3rem;
+
+    }
+
+    .hero button {
+
+      margin-top: 20px;
+
+      padding: 10px 20px;
+
+      background: white;
+
+      color: #2196f3;
+
+      border: none;
+
+      border-radius: 5px;
+
+      cursor: pointer;
+
+      transition: background 0.3s;
+
+    }
+
+    .hero button:hover {
+
+      background: #ddd;
+
+    }
+
+    /* ===== Sections ===== */
+
+    section {
+
+      padding: 60px 20px;
+
+      max-width: 1100px;
+
+      margin: auto;
+
+    }
+
+    section h2 {
+
+      text-align: center;
+
+      margin-bottom: 30px;
+
+      font-size: 2rem;
+
+      color: #222;
+
+    }
+
+    .about, .projects, .contact {
+
+      background: #fff;
+
+      border-radius: 10px;
+
+      padding: 30px;
+
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+
+      margin-bottom: 40px;
+
+    }
+
+    /* ===== Projects Grid ===== */
+
+    .project-grid {
+
+      display: grid;
+
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+      gap: 20px;
+
+    }
+
+    .project {
+
+      background: #f9f9f9;
+
+      padding: 20px;
+
+      border-radius: 8px;
+
+      text-align: center;
+
+      transition: transform 0.3s;
+
+    }
+
+    .project:hover {
+
+      transform: scale(1.05);
+
+    }
+
+    /* ===== Contact ===== */
+
+    form {
+
+      display: flex;
+
+      flex-direction: column;
+
+    }
+
+    form input, form textarea {
+
+      margin-bottom: 15px;
+
+      padding: 10px;
+
+      border: 1px solid #ccc;
+
+      border-radius: 5px;
+
+    }
+
+    form button {
+
+      padding: 10px;
+
+      background: #2196f3;
+
+      color: white;
+
+      border: none;
+
+      border-radius: 5px;
+
+      cursor: pointer;
+
+      transition: background 0.3s;
+
+    }
+
+    form button:hover {
+
+      background: #1976d2;
+
+    }
+
+    /* ===== Footer ===== */
+
+    footer {
+
+      text-align: center;
+
+      padding: 20px;
+
+      background: #111;
+
+      color: #fff;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- ===== Navbar ===== -->
+
+  <header>
+
+    <nav>
+
+      <h2>MyPortfolio</h2>
+
+      <ul>
+
+        <li><a href="#about">About</a></li>
+
+        <li><a href="#projects">Projects</a></li>
+
+        <li><a href="#contact">Contact</a></li>
+
+      </ul>
+
+    </nav>
+
+  </header>
+
+  <!-- ===== Hero Section ===== -->
+
+  <section class="hero">
+
+    <h1>Hello, I'm <span style="color:#ffe082;">DENESH M</span></h1>
+
+    <p>Web Developer | Designer | Coder</p>
+
+    <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+
+      Hire Me
+
+    </button>
+
+  </section>
+
+  <!-- ===== About Section ===== -->
+
+  <section id="about" class="about">
+
+    <h2>About Me</h2>
+
+    <p>
+
+      I am a passionate developer skilled in HTML, CSS, and JavaScript. 
+
+      I love creating modern and responsive websites that deliver great user experiences. 
+
+      Always eager to learn new technologies and improve my craft.
+
+    </p>
+
+  </section>
+
+  <!-- ===== Projects Section ===== -->
+
+  <section id="projects" class="projects">
+
+    <h2>My Projects</h2>
+
+    <div class="project-grid">
+
+      <div class="project">
+
+        <h3>Project 1</h3>
+
+        <p>Description of your first project.</p>
+
+      </div>
+
+      <div class="project">
+
+        <h3>Project 2</h3>
+
+        <p>Description of your second project.</p>
+
+      </div>
+
+      <div class="project">
+
+        <h3>Project 3</h3>
+
+        <p>Description of your third project.</p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ===== Contact Section ===== -->
+
+  <section id="contact" class="contact">
+
+    <h2>Contact Me</h2>
+
+    <form onsubmit="sendMessage(event)">
+
+      <input type="text" placeholder="Your Name" required>
+
+      <input type="email" placeholder="Your Email" required>
+
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+
+      <button type="submit">Send</button>
+
+    </form>
+
+  </section>
+
+  <!-- ===== Footer ===== -->
+
+  <footer>
+
+    <p>© 2025 Your Name. All Rights Reserved.</p>
+
+  </footer>
+
+  <!-- ===== JavaScript ===== -->
+
+  <script>
+
+    function sendMessage(event) {
+
+      event.preventDefault();
+
+      alert("Thank you! Your message has been sent.");
+
+    }
+
+  </script>
+
+</body>
+
+</html>
+
+AGENDA
+
+1.Problem statement
+
+2.project Overview
+
+3.End users
+
+4.Tools and technologies
+
+5.Portfolio design and layout
+
+6.Features and functionality
+
+7.result and screenshot
+
+8.conclussion
+
+9.Git hub link
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>
